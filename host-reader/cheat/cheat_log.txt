@@ -1,0 +1,170 @@
+[22:22:55.651] ==== mlbb_host starting ====
+[22:22:55.652] VMM: reused cached pVM = 000002A366E50000
+[22:22:55.652] VMM: BstkVMM=00007FFEDBB00000 read=00007FFEDBCED990 write=00007FFEDBCEE7D0 cast=00007FFEDBCED3E0 cpu=00007FFEDBD00C30
+[22:22:55.652] VMM: 4 vCPUs
+[22:22:55.680] ADB: using C:\Program Files\BlueStacks_nxt\HD-Adb.exe
+[22:22:55.714] ADB: connect 127.0.0.1:5586 -> already connected to 127.0.0.1:5586
+[22:22:55.777] ADB: device 127.0.0.1:5586 has the game
+[22:22:55.863] libcsharp.so base = 0x79252a600000
+[22:22:55.910] render adapter: AMD Radeon RX 7700 XT (hardware, 12081 MB VRAM, feature level b000)
+[22:22:55.927] assets loaded: minimap=ok heroes=ok mapicons=22/22
+[22:22:55.929] retri: HUD templates loaded
+[22:22:55.967] room: 10 players (plain)
+[22:22:55.968]   uid=418500636 camp=1 name=neza paxley
+[22:22:55.969]   uid=530742495 camp=2 name=٩(●˙—˙●)۶
+[22:22:55.969]   uid=546889539 camp=1 name=Samit
+[22:22:55.969]   uid=942984877 camp=1 name=вℓα¢к ѕωαη
+[22:22:55.969]   uid=1127574886 camp=2 name=ᴏʙᴀɴᴀɪ
+[22:22:55.970]   uid=1186781161 camp=1 name=Cᴀʟᴠɪɴ〆CW
+[22:22:55.970]   uid=1379817353 camp=1 name=Absolute Level999..
+[22:22:55.971]   uid=1540910751 camp=2 name=Raspberry~
+[22:22:55.971]   uid=2087866998 camp=2 name=FANG YUAN !
+[22:22:55.971]   uid=2117967792 camp=2 name=Who is Fuze ?
+[22:22:55.971] room: missing glyph U+006E (uid=418500636 name=neza paxley)
+[22:22:55.972] room: missing glyph U+0065 (uid=418500636 name=neza paxley)
+[22:22:55.972] room: missing glyph U+007A (uid=418500636 name=neza paxley)
+[22:22:55.972] room: missing glyph U+0061 (uid=418500636 name=neza paxley)
+[22:22:55.973] room: missing glyph U+0020 (uid=418500636 name=neza paxley)
+[22:22:55.973] room: missing glyph U+0070 (uid=418500636 name=neza paxley)
+[22:22:55.973] room: missing glyph U+0061 (uid=418500636 name=neza paxley)
+[22:22:55.974] room: missing glyph U+0078 (uid=418500636 name=neza paxley)
+[22:22:55.974] room: missing glyph U+006C (uid=418500636 name=neza paxley)
+[22:22:55.975] room: missing glyph U+0065 (uid=418500636 name=neza paxley)
+[22:22:55.975] room: missing glyph U+0079 (uid=418500636 name=neza paxley)
+[22:22:55.975] room: missing glyph U+0669 (uid=530742495 name=٩(●˙—˙●)۶)
+[22:22:55.975] room: missing glyph U+0028 (uid=530742495 name=٩(●˙—˙●)۶)
+[22:22:55.976] room: missing glyph U+25CF (uid=530742495 name=٩(●˙—˙●)۶)
+[22:22:55.976] room: missing glyph U+02D9 (uid=530742495 name=٩(●˙—˙●)۶)
+[22:22:55.976] room: missing glyph U+2014 (uid=530742495 name=٩(●˙—˙●)۶)
+[22:22:55.976] room: missing glyph U+02D9 (uid=530742495 name=٩(●˙—˙●)۶)
+[22:22:55.976] room: missing glyph U+25CF (uid=530742495 name=٩(●˙—˙●)۶)
+[22:22:55.977] room: missing glyph U+0029 (uid=530742495 name=٩(●˙—˙●)۶)
+[22:22:55.977] room: missing glyph U+06F6 (uid=530742495 name=٩(●˙—˙●)۶)
+[22:22:55.977] room: missing glyph U+0053 (uid=546889539 name=Samit)
+[22:22:55.978] room: missing glyph U+0061 (uid=546889539 name=Samit)
+[22:22:55.978] room: missing glyph U+006D (uid=546889539 name=Samit)
+[22:22:55.978] room: missing glyph U+0069 (uid=546889539 name=Samit)
+[22:22:55.979] room: missing glyph U+0074 (uid=546889539 name=Samit)
+[22:22:55.979] room: missing glyph U+0432 (uid=942984877 name=вℓα¢к ѕωαη)
+[22:22:55.979] room: missing glyph U+2113 (uid=942984877 name=вℓα¢к ѕωαη)
+[22:22:55.980] room: missing glyph U+03B1 (uid=942984877 name=вℓα¢к ѕωαη)
+[22:22:55.980] room: missing glyph U+00A2 (uid=942984877 name=вℓα¢к ѕωαη)
+[22:22:55.980] room: missing glyph U+043A (uid=942984877 name=вℓα¢к ѕωαη)
+[22:22:55.981] room: missing glyph U+0020 (uid=942984877 name=вℓα¢к ѕωαη)
+[22:22:55.981] room: missing glyph U+0455 (uid=942984877 name=вℓα¢к ѕωαη)
+[22:22:55.982] room: missing glyph U+03C9 (uid=942984877 name=вℓα¢к ѕωαη)
+[22:22:55.982] room: missing glyph U+03B1 (uid=942984877 name=вℓα¢к ѕωαη)
+[22:22:55.982] room: missing glyph U+03B7 (uid=942984877 name=вℓα¢к ѕωαη)
+[22:22:55.983] room: missing glyph U+1D0F (uid=1127574886 name=ᴏʙᴀɴᴀɪ)
+[22:22:55.983] room: missing glyph U+0299 (uid=1127574886 name=ᴏʙᴀɴᴀɪ)
+[22:22:55.983] room: missing glyph U+1D00 (uid=1127574886 name=ᴏʙᴀɴᴀɪ)
+[22:22:55.983] room: missing glyph U+0274 (uid=1127574886 name=ᴏʙᴀɴᴀɪ)
+[22:22:55.984] room: missing glyph U+1D00 (uid=1127574886 name=ᴏʙᴀɴᴀɪ)
+[22:22:55.984] room: missing glyph U+026A (uid=1127574886 name=ᴏʙᴀɴᴀɪ)
+[22:22:55.984] room: missing glyph U+0043 (uid=1186781161 name=Cᴀʟᴠɪɴ〆CW)
+[22:22:55.985] room: missing glyph U+1D00 (uid=1186781161 name=Cᴀʟᴠɪɴ〆CW)
+[22:22:55.985] room: missing glyph U+029F (uid=1186781161 name=Cᴀʟᴠɪɴ〆CW)
+[22:22:55.986] room: missing glyph U+1D20 (uid=1186781161 name=Cᴀʟᴠɪɴ〆CW)
+[22:22:55.986] room: missing glyph U+026A (uid=1186781161 name=Cᴀʟᴠɪɴ〆CW)
+[22:22:55.986] room: missing glyph U+0274 (uid=1186781161 name=Cᴀʟᴠɪɴ〆CW)
+[22:22:55.986] room: missing glyph U+3006 (uid=1186781161 name=Cᴀʟᴠɪɴ〆CW)
+[22:22:55.987] room: missing glyph U+0043 (uid=1186781161 name=Cᴀʟᴠɪɴ〆CW)
+[22:22:55.987] room: missing glyph U+0057 (uid=1186781161 name=Cᴀʟᴠɪɴ〆CW)
+[22:22:55.987] room: missing glyph U+0041 (uid=1379817353 name=Absolute Level999..)
+[22:22:55.988] room: missing glyph U+0062 (uid=1379817353 name=Absolute Level999..)
+[22:22:55.988] room: missing glyph U+0073 (uid=1379817353 name=Absolute Level999..)
+[22:22:55.988] room: missing glyph U+006F (uid=1379817353 name=Absolute Level999..)
+[22:22:55.988] room: missing glyph U+006C (uid=1379817353 name=Absolute Level999..)
+[22:22:55.989] room: missing glyph U+0075 (uid=1379817353 name=Absolute Level999..)
+[22:22:55.989] room: missing glyph U+0074 (uid=1379817353 name=Absolute Level999..)
+[22:22:55.989] room: missing glyph U+0065 (uid=1379817353 name=Absolute Level999..)
+[22:22:55.990] room: missing glyph U+0020 (uid=1379817353 name=Absolute Level999..)
+[22:22:55.990] room: missing glyph U+004C (uid=1379817353 name=Absolute Level999..)
+[22:22:55.990] room: missing glyph U+0065 (uid=1379817353 name=Absolute Level999..)
+[22:22:55.990] room: missing glyph U+0076 (uid=1379817353 name=Absolute Level999..)
+[22:22:55.991] room: missing glyph U+0065 (uid=1379817353 name=Absolute Level999..)
+[22:22:55.991] room: missing glyph U+006C (uid=1379817353 name=Absolute Level999..)
+[22:22:55.991] room: missing glyph U+0039 (uid=1379817353 name=Absolute Level999..)
+[22:22:55.992] room: missing glyph U+0039 (uid=1379817353 name=Absolute Level999..)
+[22:22:55.992] room: missing glyph U+0039 (uid=1379817353 name=Absolute Level999..)
+[22:22:55.992] room: missing glyph U+002E (uid=1379817353 name=Absolute Level999..)
+[22:22:55.993] room: missing glyph U+002E (uid=1379817353 name=Absolute Level999..)
+[22:22:55.993] room: missing glyph U+0052 (uid=1540910751 name=Raspberry~)
+[22:22:55.993] room: missing glyph U+0061 (uid=1540910751 name=Raspberry~)
+[22:22:55.994] room: missing glyph U+0073 (uid=1540910751 name=Raspberry~)
+[22:22:55.994] room: missing glyph U+0070 (uid=1540910751 name=Raspberry~)
+[22:22:55.994] room: missing glyph U+0062 (uid=1540910751 name=Raspberry~)
+[22:22:55.995] room: missing glyph U+0065 (uid=1540910751 name=Raspberry~)
+[22:22:55.995] room: missing glyph U+0072 (uid=1540910751 name=Raspberry~)
+[22:22:55.996] room: missing glyph U+0072 (uid=1540910751 name=Raspberry~)
+[22:22:55.996] room: missing glyph U+0079 (uid=1540910751 name=Raspberry~)
+[22:22:55.996] room: missing glyph U+007E (uid=1540910751 name=Raspberry~)
+[22:22:55.996] room: missing glyph U+0046 (uid=2087866998 name=FANG YUAN !)
+[22:22:55.997] room: missing glyph U+0041 (uid=2087866998 name=FANG YUAN !)
+[22:22:55.997] room: missing glyph U+004E (uid=2087866998 name=FANG YUAN !)
+[22:22:55.997] room: missing glyph U+0047 (uid=2087866998 name=FANG YUAN !)
+[22:22:55.997] room: missing glyph U+0020 (uid=2087866998 name=FANG YUAN !)
+[22:22:55.998] room: missing glyph U+0059 (uid=2087866998 name=FANG YUAN !)
+[22:22:55.998] room: missing glyph U+0055 (uid=2087866998 name=FANG YUAN !)
+[22:22:55.998] room: missing glyph U+0041 (uid=2087866998 name=FANG YUAN !)
+[22:22:55.999] room: missing glyph U+004E (uid=2087866998 name=FANG YUAN !)
+[22:22:55.999] room: missing glyph U+0020 (uid=2087866998 name=FANG YUAN !)
+[22:22:55.999] room: missing glyph U+0021 (uid=2087866998 name=FANG YUAN !)
+[22:22:56.000] room: missing glyph U+0057 (uid=2117967792 name=Who is Fuze ?)
+[22:22:56.000] room: missing glyph U+0068 (uid=2117967792 name=Who is Fuze ?)
+[22:22:56.000] room: missing glyph U+006F (uid=2117967792 name=Who is Fuze ?)
+[22:22:56.001] room: missing glyph U+0020 (uid=2117967792 name=Who is Fuze ?)
+[22:22:56.001] room: missing glyph U+0069 (uid=2117967792 name=Who is Fuze ?)
+[22:22:56.001] room: missing glyph U+0073 (uid=2117967792 name=Who is Fuze ?)
+[22:22:56.001] room: missing glyph U+0020 (uid=2117967792 name=Who is Fuze ?)
+[22:22:56.002] room: missing glyph U+0046 (uid=2117967792 name=Who is Fuze ?)
+[22:22:56.002] room: missing glyph U+0075 (uid=2117967792 name=Who is Fuze ?)
+[22:22:56.002] room: missing glyph U+007A (uid=2117967792 name=Who is Fuze ?)
+[22:22:56.003] room: missing glyph U+0065 (uid=2117967792 name=Who is Fuze ?)
+[22:22:56.003] room: missing glyph U+0020 (uid=2117967792 name=Who is Fuze ?)
+[22:22:56.003] room: missing glyph U+003F (uid=2117967792 name=Who is Fuze ?)
+[00:21:13.999] room: 10 players (plain)
+[00:21:14.000]   uid=366075326 camp=2 name=[> N!GHT W!NG II <]
+[00:21:14.001]   uid=374810041 camp=2 name=Λɴʌsᴛʌsʏʌ
+[00:21:14.001]   uid=1061638872 camp=1 name=Oρԋҽℓια.
+[00:21:14.002]   uid=1349596994 camp=2 name=Kill
+[00:21:14.002]   uid=1350668924 camp=2 name=愛 Sʜᴀɴᴋs 乂
+[00:21:14.002]   uid=1657277830 camp=1 name=Sakazui(Akaino)
+[00:21:14.003]   uid=1759125156 camp=1 name=N Ξ Ꮋ Ꮋ
+[00:21:14.007]   uid=1779697381 camp=1 name=ㅤᏢαꪜꫀꪶㅤ
+[00:21:14.007]   uid=1903923242 camp=2 name=Cyb Chef
+[00:21:14.007]   uid=2117967792 camp=1 name=Who is Fuze ?
+[00:45:26.164] room: 10 players (plain)
+[00:45:26.164]   uid=92064192 camp=2 name=Oɴᴇᴛᴀᴘ亗
+[00:45:26.165]   uid=1061638872 camp=2 name=Oρԋҽℓια.
+[00:45:26.165]   uid=1229851241 camp=1 name=ᴍყꜱƚᥱrყ
+[00:45:26.166]   uid=1271741540 camp=1 name=ᴢʏɴᴏx
+[00:45:26.167]   uid=1421789387 camp=1 name=ιηƒєяηуѕια
+[00:45:26.167]   uid=1476858519 camp=2 name=Juro Gulo
+[00:45:26.167]   uid=1536059454 camp=1 name=мун06
+[00:45:26.167]   uid=1682772015 camp=1 name=么Rynxzei龍
+[00:45:26.168]   uid=1897211564 camp=2 name=ＲＩＡＤ
+[00:45:26.168]   uid=2117967792 camp=2 name=Who is Fuze ?
+[01:22:20.073] room: 10 players (plain)
+[01:22:20.074]   uid=199742414 camp=2 name=-Kurkure
+[01:22:20.074]   uid=434539853 camp=2 name=᥎іᥱᥒ.
+[01:22:20.075]   uid=667502079 camp=1 name=Dᴏɴᴋᴇʏ
+[01:22:20.076]   uid=811687362 camp=2 name=ɴᴇᴠᴀᴅᴀ
+[01:22:20.076]   uid=865467311 camp=2 name=᥎і᥎іᥱᥒ.
+[01:22:20.077]   uid=1061638872 camp=1 name=Oρԋҽℓια.
+[01:22:20.077]   uid=1648658449 camp=2 name=ᑭαcн ᗩɗα 40
+[01:22:20.077]   uid=1657277830 camp=1 name=Sakazui(Akaino)
+[01:22:20.078]   uid=1693803593 camp=1 name=ƈɾιɱʂσɳRσʂe
+[01:22:20.078]   uid=2117967792 camp=1 name=Who is Fuze ?
+[01:51:17.631] room: 10 players (plain)
+[01:51:17.631]   uid=725587267 camp=2 name=AntiCewe
+[01:51:17.632]   uid=918660772 camp=1 name=-nezrev
+[01:51:17.632]   uid=1061638872 camp=1 name=Oρԋҽℓια.
+[01:51:17.633]   uid=1593668306 camp=2 name=ΣNIGMØID
+[01:51:17.634]   uid=1626049724 camp=2 name=♡ѕєяєηα~
+[01:51:17.634]   uid=1851160465 camp=2 name=Tecno Gaming
+[01:51:17.634]   uid=1874288861 camp=1 name=『S a v r i o n』
+[01:51:17.635]   uid=1930643944 camp=2 name=ALishaa✮⋆˙
+[01:51:17.635]   uid=2041714787 camp=1 name=SLAYER  X
+[01:51:17.636]   uid=2117967792 camp=1 name=Who is Fuze ?
+[02:11:07.978] ==== mlbb_host stopped ====
